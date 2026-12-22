@@ -1,0 +1,22 @@
+.gradle/
+**/build/
+local.properties
+.local/
+__pycache__/
+*.pyc
+android/app/src/main/assets/vosk-es/
+
+# Datos locales y compilados
+.env
+.env.*
+!\.env.example
+private/
+outputs/
+qa/
+*.wav
+*.log
+*.keystore
+*.jks
+*.pth
+*.pt
+*.safetensors

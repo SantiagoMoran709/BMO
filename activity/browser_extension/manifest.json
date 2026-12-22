@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "BMO · multimedia local",
+  "version": "1.0.0",
+  "description": "Complementa las sesiones de Windows con el tipo de contenido y portada de YouTube, YouTube Music y Spotify Web. Solo comunicación local.",
+  "permissions": ["nativeMessaging"],
+  "background": {"service_worker": "background.js"},
+  "content_scripts": [{
+    "matches": ["https://www.youtube.com/*", "https://youtube.com/*", "https://music.youtube.com/*", "https://open.spotify.com/*"],
+    "js": ["content.js"],
+    "run_at": "document_idle"
+  }]
+}
